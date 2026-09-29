@@ -1,4 +1,0 @@
-## Realatorios:
-- [[EricF3lix]]
-
-
