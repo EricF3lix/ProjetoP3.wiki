@@ -1,4 +1,4 @@
-## (142 issues)
+# (142 issues)
 
 ### #805 [closed] [Sonar] Remove this expression which always evaluates to "true"
 
