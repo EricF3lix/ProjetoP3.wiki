@@ -1,4 +1,4 @@
-ISSUES GERADAS PELO SONAR (155 issues)
+ISSUES GERADAS PELO SONAR (173 issues)
 ============================================================
 
 #1418 [closed] [Sonar] Make this private field "final", it is never reassigned.
@@ -1861,7 +1861,223 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-PARTE 2 - OUTRAS ISSUES (20 issues)
+#399 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 77
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#398 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 73
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#397 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 38
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#396 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 37
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#395 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 36
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#394 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 35
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#393 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 34
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#392 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 33
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#391 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 32
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#390 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 31
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#389 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 30
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#388 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 29
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#387 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 28
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#386 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 27
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#385 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuPrincipalFuncionario.java`
+- Linha: 26
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#28 [closed] [Sonar] Remove this unused "cabeçalho" local variable.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 65
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#27 [closed] [Sonar] Rename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 65
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#26 [closed] [Sonar] Refactor this method to reduce its Cognitive Complexity from 27 to the 15 allowed.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuContratos.java`
+- Linha: 75
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+OUTRAS ISSUES (20 issues)
 ============================================================
 
 #1427 [closed] Tela principal sem icones
