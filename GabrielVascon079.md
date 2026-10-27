@@ -1,4 +1,4 @@
-PARTE 1 - ISSUES GERADAS PELO SONAR (42 issues)
+ISSUES GERADAS PELO SONAR (70 issues)
 ============================================================
 
 #798 [closed] [Sonar] Use full commit SHA hash for this dependency.
@@ -505,7 +505,343 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-PARTE 2 - OUTRAS ISSUES (224 issues)
+#99 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 38
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#98 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 37
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#97 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 36
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#96 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 35
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#95 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 34
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#94 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 33
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#93 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 32
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#92 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 31
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#91 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 30
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#90 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 29
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#73 [closed] [Sonar] Use full commit SHA hash for this dependency.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 74
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#72 [closed] [Sonar] Use full commit SHA hash for this dependency.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 67
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#71 [closed] [Sonar] Use full commit SHA hash for this dependency.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 64
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#70 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 90
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#69 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 89
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#68 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 88
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#67 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 88
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#66 [closed] [Sonar] Remove this unused "codeSmellTesteKanban" local variable.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/main/Main.java`
+- Linha: 36
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#65 [closed] [Sonar] Remove this useless assignment to local variable "codeSmellTesteKanban".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/main/Main.java`
+- Linha: 36
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#63 [closed] [Sonar] Use full commit SHA hash for this dependency.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 74
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#62 [closed] [Sonar] Use full commit SHA hash for this dependency.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 67
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#61 [closed] [Sonar] Use full commit SHA hash for this dependency.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 64
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#60 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 90
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#59 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 89
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#58 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 88
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#57 [closed] [Sonar] Avoid expanding secrets in a run block.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `.github/workflows/ci.yml`
+- Linha: 88
+- Label: duplicate, sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#56 [closed] [Sonar] Remove this unused "codeSmellTesteKanban" local variable.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/main/Main.java`
+- Linha: 36
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#55 [closed] [Sonar] Remove this useless assignment to local variable "codeSmellTesteKanban".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/main/Main.java`
+- Linha: 36
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+OUTRAS ISSUES (224 issues)
 ============================================================
 
 #1280 [closed] [CHORE] Polimento estético universal OLED Pitch Black em todos os módulos
