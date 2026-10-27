@@ -1861,8 +1861,6 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-
-============================================================
 PARTE 2 - OUTRAS ISSUES (20 issues)
 ============================================================
 
