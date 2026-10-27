@@ -1,4 +1,4 @@
-ISSUES GERADAS PELO SONAR (154 issues)
+ISSUES GERADAS PELO SONAR (209 issues)
 ============================================================
 
 #1402 [closed] [Sonar] Remove this unused private "DadosAluguelForm" class.
@@ -1849,7 +1849,667 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-PARTE 2 - OUTRAS ISSUES (31 issues)
+#326 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 69
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#325 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 65
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#324 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 59
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#323 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 56
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#322 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 55
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#321 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 47
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#320 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 43
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#319 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 32
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#318 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 31
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#317 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 30
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#316 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 29
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#315 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 28
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#314 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuLogin.java`
+- Linha: 27
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#141 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 237
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#140 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 235
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#139 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 230
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#138 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 226
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#137 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 222
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#136 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 218
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#135 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 211
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#134 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 207
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#133 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 204
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#132 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 197
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#131 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 196
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#130 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 195
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#129 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 194
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#128 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 186
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#127 [closed] [Sonar] Refactor this method to reduce its Cognitive Complexity from 33 to the 15 allowed.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 181
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#126 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 177
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#125 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 170
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#124 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 169
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#123 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 168
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#122 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 167
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#121 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 160
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#120 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 152
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#119 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 145
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#118 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 139
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#117 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 138
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#116 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 134
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#115 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 126
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#114 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 119
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#113 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 118
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#112 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 117
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#111 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 116
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#110 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 115
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#109 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 114
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#108 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 106
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#107 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 98
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#106 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 91
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#105 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 85
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#104 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 84
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#103 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 78
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#102 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 70
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#101 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 66
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#100 [closed] [Sonar] Replace this use of System.out by a logger.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/MenuCliente.java`
+- Linha: 39
+- Label: duplicate, sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+OUTRAS ISSUES (31 issues)
 ============================================================
 
 #1433 [closed] Refatorando o codigo de multas controller para cadastrar no contrato
