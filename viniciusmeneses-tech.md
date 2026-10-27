@@ -1,5 +1,4 @@
-============================================================
-PARTE 1 - ISSUES GERADAS PELO SONAR (155 issues)
+ISSUES GERADAS PELO SONAR (155 issues)
 ============================================================
 
 #1418 [closed] [Sonar] Make this private field "final", it is never reassigned.
