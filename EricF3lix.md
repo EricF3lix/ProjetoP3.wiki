@@ -1,5 +1,89 @@
-ISSUES GERADAS PELO SONAR (209 issues)
+ISSUES GERADAS PELO SONAR (216 issues)
 ============================================================
+
+#1552 [closed] [Sonar] Remove this unused import 'entidades.Fornecedor'.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPAItemRepositorioDAO.java`
+- Linha: 8
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1551 [closed] [Sonar] Remove this unused import 'entidades.Categoria'.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPAItemRepositorioDAO.java`
+- Linha: 7
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1543 [closed] [Sonar] The return type of this method should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 153
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1542 [closed] [Sonar] Make sure using a dynamically formatted SQL query is safe here.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 55
+- Label: sonar, vulnerability
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1540 [closed] [Sonar] Define a constant instead of duplicating this literal "status" 3 times.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/business/cruds/GerenciamentoContratos.java`
+- Linha: 29
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1530 [closed] [Sonar] Define a constant instead of duplicating this literal "select a from " 3 times.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 25
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1527 [closed] [Sonar] Remove this unused import 'java.util.Collections'.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPAItemRepositorioDAO.java`
+- Linha: 4
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
 
 #1402 [closed] [Sonar] Remove this unused private "DadosAluguelForm" class.
 
@@ -2509,8 +2593,44 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-OUTRAS ISSUES (31 issues)
+OUTRAS ISSUES (37 issues)
 ============================================================
+
+#1572 [closed] feat: Escolher o padrão de projeto a ser utilizado e implementar
+
+- Label: sem label
+
+---
+
+#1570 [closed] Refactor: Concentrar as manipulações no banco em apenas um DAO (generics)
+
+- Label: sem label
+
+---
+
+#1450 [closed] refactor: Adaptar a interface de Usuario para utilização com database
+
+- Label: refactor
+
+---
+
+#1449 [closed] build: Alterar o database local para um servidor hospedado
+
+- Label: build
+
+---
+
+#1446 [closed] refactor: Adaptar a interface de Multas para utilização com database
+
+- Label: refactor
+
+---
+
+#1443 [closed] refactor: Adaptar a interface de Contrato para utilização com database
+
+- Label: refactor
+
+---
 
 #1433 [closed] Refatorando o codigo de multas controller para cadastrar no contrato
 
