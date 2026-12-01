@@ -1,5 +1,101 @@
-ISSUES GERADAS PELO SONAR (173 issues)
+ISSUES GERADAS PELO SONAR (181 issues)
 ============================================================
+
+#1550 [closed] [Sonar] Remove this unused import 'java.util.ArrayList'.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/business/cruds/GerenciamentoCategoria.java`
+- Linha: 3
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1549 [closed] [Sonar] Remove this useless assignment to local variable "valor".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/fx/MenuItensController.java`
+- Linha: 341
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1548 [closed] [Sonar] Remove this useless assignment to local variable "taxa".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/fx/MenuItensController.java`
+- Linha: 340
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1547 [closed] [Sonar] Remove this unused "valor" local variable.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/fx/MenuItensController.java`
+- Linha: 337
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1546 [closed] [Sonar] Remove this unused "taxa" local variable.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/apresentacao/fx/MenuItensController.java`
+- Linha: 336
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1545 [closed] [Sonar] Remove this duplicated import.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPACategoriaRepositorioDAO.java`
+- Linha: 8
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1544 [closed] [Sonar] Remove this unused import 'org.hibernate.cache.spi.support.AbstractReadWriteAccess'.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPAItemRepositorioDAO.java`
+- Linha: 10
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1541 [closed] [Sonar] The return type of this method should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ICategoriaRepositorioDAO.java`
+- Linha: 14
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
 
 #1418 [closed] [Sonar] Make this private field "final", it is never reassigned.
 
@@ -2077,8 +2173,20 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-OUTRAS ISSUES (20 issues)
+OUTRAS ISSUES (22 issues)
 ============================================================
+
+#1445 [closed] refactor: Adaptar a interface de Itens para utilização com database
+
+- Label: refactor
+
+---
+
+#1444 [closed] refactor: Adaptar a interface de Categoria para utilização com database
+
+- Label: refactor
+
+---
 
 #1427 [closed] Tela principal sem icones
 
