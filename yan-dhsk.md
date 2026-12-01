@@ -1,5 +1,137 @@
-ISSUES GERADAS PELO SONAR (321 issues)
+ISSUES GERADAS PELO SONAR (332 issues)
 ============================================================
+
+#1539 [closed] [Sonar] The type of "lista" should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPAFornecedorRepositorioDAO.java`
+- Linha: 48
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1538 [closed] [Sonar] The return type of this method should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/JPAFornecedorRepositorioDAO.java`
+- Linha: 48
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1537 [closed] [Sonar] Combine this catch with the one at line 103, which has the same body.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 108
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1536 [closed] [Sonar] Combine this catch with the one at line 98, which has the same body.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 103
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1535 [closed] [Sonar] Combine this catch with the one at line 67, which has the same body.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 72
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1534 [closed] [Sonar] Combine this catch with the one at line 62, which has the same body.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 67
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1533 [closed] [Sonar] Combine this catch with the one at line 136, which has the same body.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 141
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1532 [closed] [Sonar] Combine this catch with the one at line 131, which has the same body.
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 136
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1531 [closed] [Sonar] The return type of this method should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 30
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1529 [closed] [Sonar] The return type of this method should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 24
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
+
+#1528 [closed] [Sonar] The return type of this method should be an interface such as "List" rather than the implementation "ArrayList".
+
+Detalhes da Issue (SonarCloud)
+
+- Arquivo: `src/main/java/repositories/ManipulaArquivo.java`
+- Linha: 12
+- Label: sonar, code-smell
+
+Issue gerada automaticamente pela integração Sonar-Kanban.
+
+---
 
 #1340 [closed] [Sonar] Fix this access that will throw a NullPointerException when executed.
 
@@ -3853,8 +3985,44 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-OUTRAS ISSUES (38 issues)
+OUTRAS ISSUES (44 issues)
 ============================================================
+
+#1526 [closed] fix: corrige os testes frente a mudança para utilizar database em vez de csv
+
+- Label: fix
+
+---
+
+#1442 [closed] refactor: Adaptar a interface de Fornecedor para utilização com database
+
+- Label: refactor
+
+---
+
+#1441 [closed] fix: corrigir erro no building do docker-windows com Postgree
+
+- Label: fix
+
+---
+
+#1440 [closed] refactor: Alterar a classe ManipulaArquivo para adaptção com SQL
+
+- Label: refactor
+
+---
+
+#1439 [closed] build: Adicionar o container com PostgreeSQL no Docker
+
+- Label: build
+
+---
+
+#1438 [closed] build: Adicionar dependencias no pom.xml para JPA e Hibernate
+
+- Label: build
+
+---
 
 #1434 [closed] alterar o css do popup no controller
 
