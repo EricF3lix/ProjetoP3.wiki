@@ -2602,12 +2602,6 @@ OUTRAS ISSUES (37 issues)
 
 ---
 
-#1570 [closed] Refactor: Concentrar as manipulações no banco em apenas um DAO (generics)
-
-- Label: sem label
-
----
-
 #1450 [closed] refactor: Adaptar a interface de Usuario para utilização com database
 
 - Label: refactor
