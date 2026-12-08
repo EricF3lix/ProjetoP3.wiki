@@ -3985,7 +3985,7 @@ Issue gerada automaticamente pela integração Sonar-Kanban.
 
 ---
 
-OUTRAS ISSUES (44 issues)
+OUTRAS ISSUES (45 issues)
 ============================================================
 
 #1526 [closed] fix: corrige os testes frente a mudança para utilizar database em vez de csv
@@ -4009,6 +4009,12 @@ OUTRAS ISSUES (44 issues)
 #1440 [closed] refactor: Alterar a classe ManipulaArquivo para adaptção com SQL
 
 - Label: refactor
+
+---
+
+#1570 [closed] Refactor: Concentrar as manipulações no banco em apenas um DAO (generics)
+
+- Label: feat
 
 ---
 
